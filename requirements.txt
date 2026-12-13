@@ -1,0 +1,9 @@
+music21
+numpy
+pandas
+scipy
+torch
+matplotlib
+seaborn
+statsmodels
+tqdm

@@ -1,0 +1,21 @@
+# raw + derived data (Essen is copyrighted by CCARH; do not redistribute)
+data/
+humdrum-data/
+
+# environment / OS
+.venv/
+__pycache__/
+.DS_Store
+
+# large or regenerable outputs (rerun the scripts to recreate)
+results/cache/
+results/cv/
+results/cv_exp2/
+results/cv_exp3/
+results/cv_final/
+results/logs/
+results/*.pkl
+results/*.pt
+
+# not part of the repository
+paper/paper.md

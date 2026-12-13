@@ -1,0 +1,11 @@
+culture,melodies,kk_profile,pearson_r
+german,all,major,0.905
+german,all,minor,0.371
+german,major,major,0.897
+german,major,minor,0.298
+german,minor,major,0.543
+german,minor,minor,0.838
+chinese,all,major,0.771
+chinese,all,minor,0.22
+chinese,major,major,0.771
+chinese,major,minor,0.22

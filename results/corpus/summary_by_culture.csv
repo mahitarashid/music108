@@ -1,0 +1,3 @@
+culture,melodies,notes,mean_len,median_len,min_len,max_len,mean_range_semitones,mean_abs_interval,pct_repeats,pct_skips_ge3,pct_major,post_skip_reversal_rate
+german,5327,262654,49.31,46.0,10,259,12.69,2.13,22.0,28.66,88.66,0.68
+chinese,2034,129289,63.56,52.0,17,502,15.25,2.79,14.48,43.91,100.0,0.6

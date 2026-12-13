@@ -1,0 +1,11 @@
+model,variant,culture,spearman_pooled,spearman_p,mean_melody_rho,frac_melodies_rho_neg,wilcoxon_p,r_with_empirical
+markov,LTM,german,-0.8791,0.0001,-0.8774,1.0,0.0,0.9998
+markov,LTM+STM,german,-0.8791,0.0001,-0.866,1.0,0.0,0.9954
+markov,LTM,chinese,-0.7637,0.0024,-0.6705,1.0,0.0,0.9997
+markov,LTM+STM,chinese,-0.7527,0.003,-0.6124,1.0,0.0,0.9977
+transformer,transformer,german,-0.8791,0.0001,-0.8756,1.0,0.0,0.9997
+transformer,transformer,chinese,-0.7637,0.0024,-0.6697,1.0,0.0,0.999
+markov0,order0,german,-0.7473,0.0033,-0.7009,0.9795,0.0,0.8068
+markov0,order0,chinese,-0.3516,0.2387,-0.3051,0.9931,0.0,0.6349
+markovint,LTM(cpint),german,-0.8846,0.0001,-0.8813,1.0,0.0,0.9993
+markovint,LTM(cpint),chinese,-0.7637,0.0024,-0.682,1.0,0.0,0.9998
